@@ -1,0 +1,9 @@
+# Secrets — never commit
+compose.yaml
+*password*
+*.key
+pairing*
+
+# Runtime
+*.log
+.DS_Store
